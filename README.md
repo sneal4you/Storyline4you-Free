@@ -39,17 +39,22 @@ Both licenses are delivered on the [Nightfall Storyline Discord server](https://
 2. Launch Guild Wars from the launcher, sign in and create a Dervish or Ranger character. Then close Guild Wars completely.
 3. Run the bot and select the account.
 4. At the top of the bot window, tick:
-   - the profession: **Derviche** (Dervish) or **Ranger**;
-   - **Skills (primer personaje)** for the first character of the account, or **Unlocked (segundo personaje)** if the account already finished the campaign with another character.
+   - the profession: **Dervish** or **Ranger**;
+   - **First character** for the first character of the account, or **Second character** if the account already finished the campaign with another character.
 5. Press **START**. The bot opens Guild Wars and plays the campaign.
 
 Run one bot per PC.
 
-## Latest update (27 November 2026)
+## Latest update (28 November 2026)
 
-- The bot no longer stands still for hours when a phase keeps failing: after its retries it restarts itself and Guild Wars and resumes.
-- Chahbek Village no longer loops when `/bonus` does not give the summoning stone.
-- FULL edition: fixes for To Kill a Demon (Dehjah dialogue), Kodonur Crossroads (stuck in the city), Consulate Docks (Nerashi's gate), Ranger skill purchases and the Burning Arrow capture.
+- The bot window is now in English. The options at the top are **Dervish**, **Ranger**, **First character** and **Second character**.
+- Primary Training waits until the map is fully loaded before moving.
+- Honing Your Skills (Ranger) no longer runs to the Great Hall by mistake.
+- Secondary Training and Isle of the Dead open the conversation again before answering, so the dialogue is not skipped.
+- Ranger: if a shot is blocked by a wall, the character walks towards the target; loot left during a fight is picked up afterwards.
+- Common crafting materials go to their own slot in the Xunlai storage.
+- A character that is still moving is no longer taken for a disconnected game.
+- FULL edition: fixes for Trial By Fire (tribunal answers), Uncharted Territory, Grand Court of Sebelkeh (rifts), Attack at the Kodash, Nundu Bay, All Alone in the Darkness and other phases.
 
 ## Support
 
