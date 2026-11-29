@@ -45,16 +45,12 @@ Both licenses are delivered on the [Nightfall Storyline Discord server](https://
 
 Run one bot per PC.
 
-## Latest update (28 November 2026)
+## Latest update (29 November 2026)
 
-- The bot window is now in English. The options at the top are **Dervish**, **Ranger**, **First character** and **Second character**.
-- Primary Training waits until the map is fully loaded before moving.
-- Honing Your Skills (Ranger) no longer runs to the Great Hall by mistake.
-- Secondary Training and Isle of the Dead open the conversation again before answering, so the dialogue is not skipped.
-- Ranger: if a shot is blocked by a wall, the character walks towards the target; loot left during a fight is picked up afterwards.
-- Common crafting materials go to their own slot in the Xunlai storage.
-- A character that is still moving is no longer taken for a disconnected game.
-- FULL edition: fixes for Trial By Fire (tribunal answers), Uncharted Territory, Grand Court of Sebelkeh (rifts), Attack at the Kodash, Nundu Bay, All Alone in the Darkness and other phases.
+- The summoning stone and consumables are used only after the map and the whole party have loaded, to avoid crashes on slow PCs and virtual machines when a mission starts.
+- On explorable maps the bot waits until heroes and henchmen are loaded before acting.
+- Cutscenes inside co-op missions are skipped even when they start while the character is dead (for example the ending of Blacktide Den).
+- FULL edition: Consulate Docks no longer leaves behind enemies next to the character (the group before the bombardier), and Horde of Darkness, Nundu Bay and Secrets in the Shadow wait for the map to load before acting.
 
 ## Support
 
