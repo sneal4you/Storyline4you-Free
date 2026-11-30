@@ -45,12 +45,14 @@ Both licenses are delivered on the [Nightfall Storyline Discord server](https://
 
 Run one bot per PC.
 
-## Latest update (29 November 2026)
+## Latest update (1 December 2026)
 
-- The summoning stone and consumables are used only after the map and the whole party have loaded, to avoid crashes on slow PCs and virtual machines when a mission starts.
-- On explorable maps the bot waits until heroes and henchmen are loaded before acting.
-- Cutscenes inside co-op missions are skipped even when they start while the character is dead (for example the ending of Blacktide Den).
-- FULL edition: Consulate Docks no longer leaves behind enemies next to the character (the group before the bombardier), and Horde of Darkness, Nundu Bay and Secrets in the Shadow wait for the map to load before acting.
+- New campaign selector at the top of the window: **Nightfall | Factions**. Factions (24 phases, Kurzick side) is part of the FULL edition; in the FREE edition it is shown but cannot be selected.
+- The **Mesmer** class is shown at the top as "coming soon"; it cannot be selected yet.
+- If Guild Wars shows a connection error at the character selection screen during an automatic start, the bot restarts itself and Guild Wars (up to 3 times a day).
+- Quick item pickups in the middle of a fight no longer send the character across the fight to items that dropped far away.
+- Special Delivery: the bot walks up to Jerek before talking to him.
+- FULL edition: the Factions campaign (the maps for Cantha download automatically the first time, 1.8 GB), Uncharted Territory with a new faster route, Gate of Madness kills the Lich before Shiro, and fixes in To Kill a Demon, Kodonur Crossroads and Rilohn Refuge.
 
 ## Support
 
