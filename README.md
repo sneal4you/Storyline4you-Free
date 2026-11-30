@@ -47,11 +47,13 @@ Run one bot per PC.
 
 ## Latest update (1 December 2026)
 
+- The bot is now called **STORYLINE4YOU** (window title and header).
 - New campaign selector at the top of the window: **Nightfall | Factions**. Factions (24 phases, Kurzick side) is part of the FULL edition; in the FREE edition it is shown but cannot be selected.
 - The **Mesmer** class is shown at the top as "coming soon"; it cannot be selected yet.
 - If Guild Wars shows a connection error at the character selection screen during an automatic start, the bot restarts itself and Guild Wars (up to 3 times a day).
 - Quick item pickups in the middle of a fight no longer send the character across the fight to items that dropped far away.
 - Special Delivery: the bot walks up to Jerek before talking to him.
+- FULL edition, To Vabbi!: if the character has no Signet of Capture, the bot buys it from Medando in Yohlon Haven before the escort instead of waiting next to the Acolyte's body.
 - FULL edition: the Factions campaign (the maps for Cantha download automatically the first time, 1.8 GB), Uncharted Territory with a new faster route, Gate of Madness kills the Lich before Shiro, and fixes in To Kill a Demon, Kodonur Crossroads and Rilohn Refuge.
 
 ## Support
