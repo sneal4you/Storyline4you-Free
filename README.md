@@ -30,7 +30,9 @@ The first time the bot starts it downloads its navigation maps (`maps.rar`, 1.8 
 
 ### Updating
 
-Close the bot and extract the new zip over your current folder (replace the files). Your progress, accounts, settings and license are kept: the zip no longer contains the launcher's account files. If you extract it into a new folder instead, the bot brings back your progress, accounts and license automatically the first time it starts there; then check the phases and press **START**.
+From this version on the bot **updates itself**: when a new version is published, the bot downloads it when it starts, replaces its own file and opens again. You do not need to download or extract anything.
+
+To update from an older version (only this time): close the bot and **GW Launcher** (also from its icon in the system tray, next to the clock), then extract the new zip over your current folder and choose **Replace all**. Your progress, accounts, settings and license are kept. If you extract it into a new folder instead, the bot brings them back automatically the first time it starts there; then check the phases and press **START**. If your antivirus blocks or removes the exe, add an exception for the bot folder.
 
 ## Licenses
 
@@ -53,6 +55,8 @@ Run one bot per PC.
 
 ## Latest update (1 December 2026)
 
+- The bot updates itself when a new version is published (see **Updating** above).
+- FULL edition: when a hero has an empty slot because a skill is not unlocked on the account (for example Melonni or Koss with a Ranger as first character), the bot buys it at the skill trainer in Kamadan, then in Yohlon Haven or the Grand Court of Sebelkeh.
 - Updating the bot no longer loses your progress or your launcher accounts (see **Updating** above).
 - The bot is much smaller: the navigation maps are no longer inside the exe and download automatically the first time (1.8 GB, only once). Installations that already have the maps keep them.
 - Phase 1: a character that left the tutorial island with the quest *Take the Shortcut* still in its log no longer tries to walk the island route in another town; it travels to Chahbek Village and claims the reward from Jahdugar.
