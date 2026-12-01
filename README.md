@@ -26,6 +26,12 @@ Nightfall Storyline is an automation bot for Guild Wars: Nightfall. It plays the
 
 Download `NightfallStoryline-FREE.zip` from the [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) and extract it keeping its folders. You get the bot (`NightfallStoryline-FREE.exe`) and the `launcher` folder.
 
+The first time the bot starts it downloads its navigation maps (`maps.rar`, 1.8 GB) by itself; the phases wait until the download ends. This happens only once.
+
+### Updating
+
+Close the bot and extract the new zip over your current folder (replace the files). Your progress, accounts, settings and license are kept: the zip no longer contains the launcher's account files. If you extract it into a new folder instead, the bot brings back your progress, accounts and license automatically the first time it starts there; then check the phases and press **START**.
+
 ## Licenses
 
 Both licenses are delivered on the [Nightfall Storyline Discord server](https://discord.gg/378MDSMdrF). Each license is valid for one device. Enter the key when the bot asks for it.
@@ -47,6 +53,11 @@ Run one bot per PC.
 
 ## Latest update (1 December 2026)
 
+- Updating the bot no longer loses your progress or your launcher accounts (see **Updating** above).
+- The bot is much smaller: the navigation maps are no longer inside the exe and download automatically the first time (1.8 GB, only once). Installations that already have the maps keep them.
+- Phase 1: a character that left the tutorial island with the quest *Take the Shortcut* still in its log no longer tries to walk the island route in another town; it travels to Chahbek Village and claims the reward from Jahdugar.
+- FULL edition, To Vabbi!: the mission party is formed in the Sunspear Sanctuary, the bot crosses from the Command Post to Jahai Bluffs without stopping to talk to nearby characters, and a Ranger gets Dervish as secondary profession (unlocked at the Great Temple of Balthazar if needed) and the Signet of Capture on its bar to capture Avatar of Balthazar for Melonni.
+- FULL edition, Factions: in Vizunah Square the party protects Master Togo and Brother Mhenlo and kills the Afflicted Elementalists and Monks first.
 - The bot is now called **STORYLINE4YOU** (window title and header).
 - New campaign selector at the top of the window: **Nightfall | Factions**. Factions (24 phases, Kurzick side) is part of the FULL edition; in the FREE edition it is shown but cannot be selected.
 - The **Mesmer** class is shown at the top as "coming soon"; it cannot be selected yet.
