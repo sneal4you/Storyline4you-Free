@@ -1,16 +1,17 @@
-# Nightfall Storyline FREE
+# STORYLINE4YOU (Nightfall Storyline FREE)
 
-Nightfall Storyline is an automation bot for Guild Wars: Nightfall. It plays the campaign quests and missions in order: travel, movement, party and hero setup, builds, combat, loot, inventory and mission transitions.
+STORYLINE4YOU is an automation bot for Guild Wars. It started as a bot for the Nightfall campaign and now also plays Factions (FULL edition). It plays the campaign quests and missions in order: travel, movement, party and hero setup, builds, combat, loot, inventory and mission transitions. All with one click: choose the character, press START.
 
 | Edition | Phases | Where to get it |
 |---|---|---|
 | FREE | 16 (from Chahbek Village to Blacktide Den) | This repository's [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) |
-| FULL | 58 (the whole campaign, up to Abaddon's Gate) | Download page linked in your FULL license message |
+| FULL | Nightfall 58 (the whole campaign, up to Abaddon's Gate) + Factions 24 (Kurzick side) | Download page linked in your FULL license message |
 
 ## Features
 
 - **Dervish, Ranger and Mesmer**: choose the profession of your character in the bot window.
-- **First or second character**: works on a new account and on a character of an account that already has the heroes and skills unlocked. The bot checks by itself which hero skills the account has.
+- **New or old account**: works on a brand-new account and on an account that already has the heroes and skills unlocked. The bot checks by itself which hero skills the account has; there is nothing to choose.
+- **Automatic updates**: when a new version is published, the bot downloads it when it starts and opens again. Your progress, accounts, settings and license are kept.
 - **One bot, one Guild Wars**: each bot is tied to its own Guild Wars client. Closing the bot (or a crash) closes only that client, never the clients of other accounts.
 - **Automatic recovery**: after a disconnect, a stuck loading screen or a phase that keeps failing, the bot restarts itself and its Guild Wars and continues the campaign instead of standing still.
 - **Summoning stone**: the bot asks for the Igneous Summoning Stone with `/bonus`. If your account does not get it, the bot simply continues without it.
@@ -18,7 +19,7 @@ Nightfall Storyline is an automation bot for Guild Wars: Nightfall. It plays the
 
 ## Requirements
 
-- Windows 10 or 11.
+- Windows 10 or 11, **64-bit** (the GW Launcher included with the bot only runs on 64-bit Windows).
 - A Guild Wars account with the Nightfall campaign.
 - The bot and the launcher run as administrator (Windows will ask for permission).
 
@@ -41,7 +42,7 @@ To update from an older version (only this time): close the bot and **GW Launche
 Both licenses are delivered on the [Nightfall Storyline Discord server](https://discord.gg/378MDSMdrF). Each license is valid for one device. Enter the key when the bot asks for it.
 
 - **FREE**: react with ✅ to the pinned post in the role-requests channel to get the **Tester** role, then use `/license` in the licenses channel. The key arrives by direct message and does not expire.
-- **FULL**: ask an administrator on the Discord server. The **Customer** role is given automatically about a minute after your license is registered; then use `/license` in the customers channel. You receive the key and the download link by direct message.
+- **FULL**: ask an administrator on the Discord server. Payment in euros, US dollars, Bitcoin, Ethereum or Armbraces of Truth (arms); the price list is pinned on the Discord server. The **Customer** role is given automatically about a minute after your license is registered; then use `/license` in the customers channel. You receive the key and the download link by direct message.
 
 ## How to use
 
@@ -62,6 +63,13 @@ Run one bot per PC.
 - Storage: material stacks that did not fit in the storage on the first try are stored again at the end.
 - Disconnects: the bot also detects a frozen game (60 s without the game clock moving) and restarts itself and Guild Wars.
 - FULL edition, Factions: STOP stops the bot right away; Amulet of the Mists counts as done only after talking to Suun; consumables are taken from the storage before the cooperative missions; Sunjiang District counts as done when Maatu Keep is unlocked; Boreas Seabed kills Zhu Hanuku first; the Signet of Capture is bought with gold from the storage; captures are only of elite skills of the character's professions.
+
+## Troubleshooting
+
+- **"This app can't run on your PC"** when opening the bot: the file is not the real program. Download the zip again from the [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) (not with the green **Code → Download ZIP** button) and extract it completely. The bot exe weighs about 4.6 MB; if yours weighs a few KB, it is the wrong file. If the message appears when the bot opens Guild Wars, your Windows is 32-bit: GW Launcher needs 64-bit Windows.
+- **"License not validated"** with a valid key: the bot could not reach the license server. In Spain some internet providers block it during football matches; connect a VPN (or wait until the match ends) and open the bot again.
+- **"There's no account named …"**: another GW Launcher is open (for example one from another tool). Close it, including its icon in the system tray, and start the bot again. Only one GW Launcher can run at a time.
+- **The antivirus blocks or deletes the exe**: add an exception for the bot folder.
 
 ## Support
 
