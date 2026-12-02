@@ -9,8 +9,8 @@ Nightfall Storyline is an automation bot for Guild Wars: Nightfall. It plays the
 
 ## Features
 
-- **Dervish and Ranger**: choose the profession of your character in the bot window.
-- **First or second character**: works on a new account and on a character of an account that already has the heroes and skills unlocked.
+- **Dervish, Ranger and Mesmer**: choose the profession of your character in the bot window.
+- **First or second character**: works on a new account and on a character of an account that already has the heroes and skills unlocked. The bot checks by itself which hero skills the account has.
 - **One bot, one Guild Wars**: each bot is tied to its own Guild Wars client. Closing the bot (or a crash) closes only that client, never the clients of other accounts.
 - **Automatic recovery**: after a disconnect, a stuck loading screen or a phase that keeps failing, the bot restarts itself and its Guild Wars and continues the campaign instead of standing still.
 - **Summoning stone**: the bot asks for the Igneous Summoning Stone with `/bonus`. If your account does not get it, the bot simply continues without it.
@@ -44,32 +44,22 @@ Both licenses are delivered on the [Nightfall Storyline Discord server](https://
 ## How to use
 
 1. Open `launcher\GW_Launcher.exe` and add your Guild Wars account.
-2. Launch Guild Wars from the launcher, sign in and create a Dervish or Ranger character. Then close Guild Wars completely.
+2. Launch Guild Wars from the launcher, sign in and create a Dervish, Ranger or Mesmer character. Then close Guild Wars completely.
 3. Run the bot and select the account.
-4. At the top of the bot window, tick:
-   - the profession: **Dervish** or **Ranger**;
-   - **First character** for the first character of the account, or **Second character** if the account already finished the campaign with another character.
+4. At the top of the bot window, tick the profession: **Dervish**, **Ranger** or **Mesmer**.
 5. Press **START**. The bot opens Guild Wars and plays the campaign.
 
 Run one bot per PC.
 
-## Latest update (1 December 2026)
+## Latest update (2 December 2026)
 
-- The bot updates itself when a new version is published (see **Updating** above).
-- FULL edition: when a hero has an empty slot because a skill is not unlocked on the account (for example Melonni or Koss with a Ranger as first character), the bot buys it at the skill trainer in Kamadan, then in Yohlon Haven or the Grand Court of Sebelkeh.
-- Updating the bot no longer loses your progress or your launcher accounts (see **Updating** above).
-- The bot is much smaller: the navigation maps are no longer inside the exe and download automatically the first time (1.8 GB, only once). Installations that already have the maps keep them.
-- Phase 1: a character that left the tutorial island with the quest *Take the Shortcut* still in its log no longer tries to walk the island route in another town; it travels to Chahbek Village and claims the reward from Jahdugar.
-- FULL edition, To Vabbi!: the mission party is formed in the Sunspear Sanctuary, the bot crosses from the Command Post to Jahai Bluffs without stopping to talk to nearby characters, and a Ranger gets Dervish as secondary profession (unlocked at the Great Temple of Balthazar if needed) and the Signet of Capture on its bar to capture Avatar of Balthazar for Melonni.
-- FULL edition, Factions: in Vizunah Square the party protects Master Togo and Brother Mhenlo and kills the Afflicted Elementalists and Monks first.
-- The bot is now called **STORYLINE4YOU** (window title and header).
-- New campaign selector at the top of the window: **Nightfall | Factions**. Factions (24 phases, Kurzick side) is part of the FULL edition; in the FREE edition it is shown but cannot be selected.
-- The **Mesmer** class is shown at the top as "coming soon"; it cannot be selected yet.
-- If Guild Wars shows a connection error at the character selection screen during an automatic start, the bot restarts itself and Guild Wars (up to 3 times a day).
-- Quick item pickups in the middle of a fight no longer send the character across the fight to items that dropped far away.
-- Special Delivery: the bot walks up to Jerek before talking to him.
-- FULL edition, To Vabbi!: if the character has no Signet of Capture, the bot buys it from Medando in Yohlon Haven before the escort instead of waiting next to the Acolyte's body.
-- FULL edition: the Factions campaign (the maps for Cantha download automatically the first time, 1.8 GB), Uncharted Territory with a new faster route, Gate of Madness kills the Lich before Shiro, and fixes in To Kill a Demon, Kodonur Crossroads and Rilohn Refuge.
+- **Mesmer**: the Mesmer class can now be selected. It interrupts enemy spells, hexes attackers and casters, manages its energy and buys its skills (in the FULL edition also its armor). FULL edition, Factions: it captures Energy Surge in Arborstone (its boss does not always appear, so the bot repeats the mission up to 6 times only to capture it) and Ray of Judgment in Unwaking Waters. It steps back from enemies in melee range when its health drops below 75%, and in Factions also from enemies about to die (the Afflicted explode when they die); it does not stop next to a fallen ally's body with enemies nearby.
+- The **First character / Second character** option is gone: the bot checks by itself which hero skills are unlocked on the account. A hero uses its final build only when it has all its skills, and buying hero skills no longer stops the phase.
+- Selling: if other characters stand in front of the merchant, the bot steps aside and talks to the merchant again.
+- Ranger armor: the pieces are also recognized by their item model when the merchant list does not show the expected name.
+- Storage: material stacks that did not fit in the storage on the first try are stored again at the end.
+- Disconnects: the bot also detects a frozen game (60 s without the game clock moving) and restarts itself and Guild Wars.
+- FULL edition, Factions: STOP stops the bot right away; Amulet of the Mists counts as done only after talking to Suun; consumables are taken from the storage before the cooperative missions; Sunjiang District counts as done when Maatu Keep is unlocked; Boreas Seabed kills Zhu Hanuku first; the Signet of Capture is bought with gold from the storage; captures are only of elite skills of the character's professions.
 
 ## Support
 
