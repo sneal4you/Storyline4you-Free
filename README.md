@@ -26,6 +26,8 @@ Nightfall Storyline is an automation bot for Guild Wars: Nightfall. It plays the
 
 Download `NightfallStoryline-FREE.zip` from the [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) and extract it keeping its folders. You get the bot (`NightfallStoryline-FREE.exe`) and the `launcher` folder.
 
+The bot is only in the release zip. The green **Code → Download ZIP** button of this page does not contain it.
+
 The first time the bot starts it downloads its navigation maps (`maps.rar`, 1.8 GB) by itself; the phases wait until the download ends. This happens only once.
 
 ### Updating
