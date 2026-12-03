@@ -1,10 +1,10 @@
-# STORYLINE4YOU (Nightfall Storyline FREE)
+# STORYLINE4YOU FREE
 
-STORYLINE4YOU is an automation bot for Guild Wars. It started as a bot for the Nightfall campaign and now also plays Factions (FULL edition). It plays the campaign quests and missions in order: travel, movement, party and hero setup, builds, combat, loot, inventory and mission transitions. All with one click: choose the character, press START.
+STORYLINE4YOU (formerly Nightfall Storyline) is an automation bot for Guild Wars. It started as a bot for the Nightfall campaign and now also plays Factions (FULL edition). It plays the campaign quests and missions in order: travel, movement, party and hero setup, builds, combat, loot, inventory and mission transitions. All with one click: choose the character, press START.
 
 | Edition | Phases | Where to get it |
 |---|---|---|
-| FREE | 16 (from Chahbek Village to Blacktide Den) | This repository's [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) |
+| FREE | 16 (from Chahbek Village to Blacktide Den) | This repository's [latest release](https://github.com/sneal4you/Storyline4you-Free/releases/latest) |
 | FULL | Nightfall 58 (the whole campaign, up to Abaddon's Gate) + Factions 24 (Kurzick side) | Download page linked in your FULL license message |
 
 ## Features
@@ -25,7 +25,7 @@ STORYLINE4YOU is an automation bot for Guild Wars. It started as a bot for the N
 
 ## Download
 
-Download `NightfallStoryline-FREE.zip` from the [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) and extract it keeping its folders. You get the bot (`NightfallStoryline-FREE.exe`) and the `launcher` folder.
+Download `NightfallStoryline-FREE.zip` from the [latest release](https://github.com/sneal4you/Storyline4you-Free/releases/latest) and extract it keeping its folders. You get the bot (`NightfallStoryline-FREE.exe`) and the `launcher` folder.
 
 The bot is only in the release zip. The green **Code → Download ZIP** button of this page does not contain it.
 
@@ -39,7 +39,7 @@ To update from an older version (only this time): close the bot and **GW Launche
 
 ## Licenses
 
-Both licenses are delivered on the [Nightfall Storyline Discord server](https://discord.gg/378MDSMdrF). Each license is valid for one device. Enter the key when the bot asks for it.
+Both licenses are delivered on the [STORYLINE4YOU Discord server](https://discord.gg/378MDSMdrF). Each license is valid for one device. Enter the key when the bot asks for it.
 
 - **FREE**: react with ✅ to the pinned post in the role-requests channel to get the **Tester** role, then use `/license` in the licenses channel. The key arrives by direct message and does not expire.
 - **FULL**: ask an administrator on the Discord server. Payment in euros, US dollars, Bitcoin, Ethereum or Armbraces of Truth (arms); the price list is pinned on the Discord server. The **Customer** role is given automatically about a minute after your license is registered; then use `/license` in the customers channel. You receive the key and the download link by direct message.
@@ -66,7 +66,7 @@ Run one bot per PC.
 
 ## Troubleshooting
 
-- **"This app can't run on your PC"** when opening the bot: the file is not the real program. Download the zip again from the [latest release](https://github.com/sneal4you/Nightfall-Storyline-Free/releases/latest) (not with the green **Code → Download ZIP** button) and extract it completely. The bot exe weighs about 4.6 MB; if yours weighs a few KB, it is the wrong file. If the message appears when the bot opens Guild Wars, your Windows is 32-bit: GW Launcher needs 64-bit Windows.
+- **"This app can't run on your PC"** when opening the bot: the file is not the real program. Download the zip again from the [latest release](https://github.com/sneal4you/Storyline4you-Free/releases/latest) (not with the green **Code → Download ZIP** button) and extract it completely. The bot exe weighs about 4.6 MB; if yours weighs a few KB, it is the wrong file. If the message appears when the bot opens Guild Wars, your Windows is 32-bit: GW Launcher needs 64-bit Windows.
 - **"License not validated"** with a valid key: the bot could not reach the license server. In Spain some internet providers block it during football matches; connect a VPN (or wait until the match ends) and open the bot again.
 - **"There's no account named …"**: another GW Launcher is open (for example one from another tool). Close it, including its icon in the system tray, and start the bot again. Only one GW Launcher can run at a time.
 - **The antivirus blocks or deletes the exe**: add an exception for the bot folder.
