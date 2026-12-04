@@ -1,4 +1,7 @@
 {
-  "FULL": { "version": "2026.12.03.1", "md5": "07a795e07c2082dd9eda6025cd22b305" },
-  "FREE": { "version": "2026.12.03.1", "md5": "746489016a234ea6334d119016a792ef" }
+  "FULL": { "version": "2026.12.04.1", "md5": "285f7f6d3cc2b87bae0e712cec17f084" },
+  "FREE": { "version": "2026.12.04.1", "md5": "97bfd208845c41a6b1eee449c8083ac4" },
+  "S4Y-FULL": { "version": "2026.12.04.1", "md5": "a51d85202539a3026a57aac46e135fe5" },
+  "S4Y-FREE": { "version": "2026.12.04.1", "md5": "7013584660486ad8160be9dd32f3aa90" },
+  "S4Y-LIFETIME": { "version": "2026.12.04.1", "md5": "1c867fbe607886efd125cf6a4315ac57" }
 }

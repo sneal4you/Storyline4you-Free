@@ -6,6 +6,7 @@ STORYLINE4YOU (formerly Nightfall Storyline) is an automation bot for Guild Wars
 |---|---|---|
 | FREE | 16 (from Chahbek Village to Blacktide Den) | This repository's [latest release](https://github.com/sneal4you/Storyline4you-Free/releases/latest) |
 | FULL | Nightfall 58 (the whole campaign, up to Abaddon's Gate) + Factions 24 (Kurzick side) | Download page linked in your FULL license message |
+| LIFETIME | Everything in FULL, plus multibot (several bots at once from the same folder) and Char4you (character creator) | Download page linked in your LIFETIME license message |
 
 ## Features
 
@@ -25,7 +26,7 @@ STORYLINE4YOU (formerly Nightfall Storyline) is an automation bot for Guild Wars
 
 ## Download
 
-Download `NightfallStoryline-FREE.zip` from the [latest release](https://github.com/sneal4you/Storyline4you-Free/releases/latest) and extract it keeping its folders. You get the bot (`NightfallStoryline-FREE.exe`) and the `launcher` folder.
+Download `Storyline4you-FREE.zip` from the [latest release](https://github.com/sneal4you/Storyline4you-Free/releases/latest) and extract it keeping its folders. You get the bot (`Storyline4you-FREE.exe`) and the `launcher` folder.
 
 The bot is only in the release zip. The green **Code → Download ZIP** button of this page does not contain it.
 
@@ -39,10 +40,11 @@ To update from an older version (only this time): close the bot and **GW Launche
 
 ## Licenses
 
-Both licenses are delivered on the [STORYLINE4YOU Discord server](https://discord.gg/378MDSMdrF). Each license is valid for one device. Enter the key when the bot asks for it.
+All licenses are delivered on the [STORYLINE4YOU Discord server](https://discord.gg/378MDSMdrF). Each license is valid for one device. Enter the key when the bot asks for it.
 
 - **FREE**: react with ✅ to the pinned post in the role-requests channel to get the **Tester** role, then use `/license` in the licenses channel. The key arrives by direct message and does not expire.
 - **FULL**: ask an administrator on the Discord server. Payment in euros, US dollars, Bitcoin, Ethereum or Armbraces of Truth (arms); the price list is pinned on the Discord server. The **Customer** role is given automatically about a minute after your license is registered; then use `/license` in the customers channel. You receive the key and the download link by direct message.
+- **LIFETIME**: like FULL, but it never expires and its download is the LIFETIME edition (multibot and Char4you). Ask an administrator on the Discord server; it is delivered the same way as FULL.
 
 ## How to use
 
