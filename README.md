@@ -58,6 +58,7 @@ Run one bot per PC.
 
 ## Latest update (6 December 2026)
 
+- **REPORT BUG** is now also in the FREE edition: one click sends the screenshots and the log of the session to the developers.
 - **Ranger** (all editions): the Ranger steps back behind its party when enemies reach melee range, instead of shooting without moving.
 - **FREE phases**: Honing Your Skills (the run through Plains of Jarin no longer gets stuck; the Sunspear Scout is searched only when the map is loaded), Secondary Training (the summoning stone no longer breaks Rafiki's dialogue), Isle of the Dead (incomplete party right after loading, the escort of Ensign Lumi, getting stuck in Cliffs of Dohjok), Bad Tide Rising (the area is cleared before going back to Kamadan) and Blacktide Den (the Corsair Garb is picked up and recognized).
 - **Party**: the bot waits until Guild Wars has rebuilt the party after loading a map before checking it, and a slow PC no longer counts as a missing member.
@@ -75,4 +76,4 @@ Run one bot per PC.
 
 ## Support
 
-Report problems in the Discord server, with the phase and the time when it happened.
+Press the red **REPORT BUG** button at the top of the bot window. It sends a screenshot of Guild Wars and of the bot, plus the log of the session, to the developers; you can also add a short description. Reports are reviewed and fixed as soon as possible.
