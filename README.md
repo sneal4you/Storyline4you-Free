@@ -56,15 +56,15 @@ All licenses are delivered on the [STORYLINE4YOU Discord server](https://discord
 
 Run one bot per PC.
 
-## Latest update (2 December 2026)
+## Latest update (6 December 2026)
 
-- **Mesmer**: the Mesmer class can now be selected. It interrupts enemy spells, hexes attackers and casters, manages its energy and buys its skills (in the FULL edition also its armor). FULL edition, Factions: it captures Energy Surge in Arborstone (its boss does not always appear, so the bot repeats the mission up to 6 times only to capture it) and Ray of Judgment in Unwaking Waters. It steps back from enemies in melee range when its health drops below 75%, and in Factions also from enemies about to die (the Afflicted explode when they die); it does not stop next to a fallen ally's body with enemies nearby.
-- The **First character / Second character** option is gone: the bot checks by itself which hero skills are unlocked on the account. A hero uses its final build only when it has all its skills, and buying hero skills no longer stops the phase.
-- Selling: if other characters stand in front of the merchant, the bot steps aside and talks to the merchant again.
-- Ranger armor: the pieces are also recognized by their item model when the merchant list does not show the expected name.
-- Storage: material stacks that did not fit in the storage on the first try are stored again at the end.
-- Disconnects: the bot also detects a frozen game (60 s without the game clock moving) and restarts itself and Guild Wars.
-- FULL edition, Factions: STOP stops the bot right away; Amulet of the Mists counts as done only after talking to Suun; consumables are taken from the storage before the cooperative missions; Sunjiang District counts as done when Maatu Keep is unlocked; Boreas Seabed kills Zhu Hanuku first; the Signet of Capture is bought with gold from the storage; captures are only of elite skills of the character's professions.
+- **Ranger** (all editions): the Ranger steps back behind its party when enemies reach melee range, instead of shooting without moving.
+- **FREE phases**: Honing Your Skills (the run through Plains of Jarin no longer gets stuck; the Sunspear Scout is searched only when the map is loaded), Secondary Training (the summoning stone no longer breaks Rafiki's dialogue), Isle of the Dead (incomplete party right after loading, the escort of Ensign Lumi, getting stuck in Cliffs of Dohjok), Bad Tide Rising (the area is cleared before going back to Kamadan) and Blacktide Den (the Corsair Garb is picked up and recognized).
+- **Party**: the bot waits until Guild Wars has rebuilt the party after loading a map before checking it, and a slow PC no longer counts as a missing member.
+- **Selling and storage**: the bot walks right up to the merchant and talks to it again if the merchant window does not open; it no longer crosses a portal on its way to the merchant; every common material goes to its own slot in the material storage.
+- FULL edition, Nightfall: when the last Nightfall phase ends, the bot goes on with Factions by itself. Fixes in The Time Is Nigh, Consulate Docks, Kodonur Crossroads, Rilohn Refuge, Dzagonur Bastion, A Deal's A Deal, Rally the Princes, All Alone in the Darkness, Attack at the Kodash and Gate of Pain.
+- FULL edition, Factions (tested with four Rangers at once, all 24 phases completed): Dunkoro now carries a resurrection skill (Guild Wars ends a mission when your character dies and nobody in the party can resurrect); heroes get the right build every time you change outpost; Vizunah Square keeps Master Togo and Mhenlo together; Tahnnakai Temple, Arborstone, Into the Whirlpool and Raisu Palace fixes; Sunjiang District uses a healer and skips cutscenes during the fight; The Eternal Grove defends the north tree with the whole party in the second wave; Imperial Sanctum kills the "Bound" spirits first, so the banished party members come back during the fight with Shiro.
+- LIFETIME edition: several bots at once from the same folder (four Rangers played Nightfall and Factions at the same time on one PC).
 
 ## Troubleshooting
 
