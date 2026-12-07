@@ -56,16 +56,15 @@ All licenses are delivered on the [STORYLINE4YOU Discord server](https://discord
 
 Run one bot per PC.
 
-## Latest update (6 December 2026)
+## Latest update (7 December 2026)
 
-- **REPORT BUG** is now also in the FREE edition: one click sends the screenshots and the log of the session to the developers.
-- **Ranger** (all editions): the Ranger steps back behind its party when enemies reach melee range, instead of shooting without moving.
-- **FREE phases**: Honing Your Skills (the run through Plains of Jarin no longer gets stuck; the Sunspear Scout is searched only when the map is loaded), Secondary Training (the summoning stone no longer breaks Rafiki's dialogue), Isle of the Dead (incomplete party right after loading, the escort of Ensign Lumi, getting stuck in Cliffs of Dohjok), Bad Tide Rising (the area is cleared before going back to Kamadan) and Blacktide Den (the Corsair Garb is picked up and recognized).
-- **Party**: the bot waits until Guild Wars has rebuilt the party after loading a map before checking it, and a slow PC no longer counts as a missing member.
-- **Selling and storage**: the bot walks right up to the merchant and talks to it again if the merchant window does not open; it no longer crosses a portal on its way to the merchant; every common material goes to its own slot in the material storage.
-- FULL edition, Nightfall: when the last Nightfall phase ends, the bot goes on with Factions by itself. Fixes in The Time Is Nigh, Consulate Docks, Kodonur Crossroads, Rilohn Refuge, Dzagonur Bastion, A Deal's A Deal, Rally the Princes, All Alone in the Darkness, Attack at the Kodash and Gate of Pain.
-- FULL edition, Factions (tested with four Rangers at once, all 24 phases completed): Dunkoro now carries a resurrection skill (Guild Wars ends a mission when your character dies and nobody in the party can resurrect); heroes get the right build every time you change outpost; Vizunah Square keeps Master Togo and Mhenlo together; Tahnnakai Temple, Arborstone, Into the Whirlpool and Raisu Palace fixes; Sunjiang District uses a healer and skips cutscenes during the fight; The Eternal Grove defends the north tree with the whole party in the second wave; Imperial Sanctum kills the "Bound" spirits first, so the banished party members come back during the fight with Shiro.
-- LIFETIME edition: several bots at once from the same folder (four Rangers played Nightfall and Factions at the same time on one PC).
+- **The Eternal Grove** (FULL, Factions): stronger defence of the north tree. The three juggernauts now stay next to the north tree, the party leaves a far fight when enemies reach the north Tree Singers, and after the two north turtles it guards the north tree before clearing the rest of the map. The pathfinder maps are loaded when the mission starts, so the bot no longer freezes in the middle of a fight. A Mesmer only steps back when an enemy is in melee range.
+- **Imperial Sanctum** (FULL): Shiro is always attacked, also during Meditation of the Reaper.
+- **Tihark Orchard** (Ranger): Troll Unguent instead of Savage Shot; the Ranger heals up before Jejumba and before the harpy invasion, no longer steps away from Jejumba when he follows, and no longer uses the Dervish skill bar while walking.
+- **Skipped phases**: if Honing Your Skills was skipped by hand, Secondary Training claims its reward first, and The Honorable General farms the missing Sunspear points before First Spear.
+- **Kamadan**: the bot waits a moment after talking to an NPC before opening the storage (a game crash was reported there).
+- **All editions**: the bot restarts Guild Wars after 90 s without a stable map; items with no merchant value are kept instead of failing to sell; REPORT BUG screenshots never include other windows.
+- Found a problem? Press **REPORT BUG** in the bot.
 
 ## Troubleshooting
 

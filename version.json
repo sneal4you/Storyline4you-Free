@@ -1,7 +1,7 @@
 {
-  "FULL": { "version": "261206B", "md5": "bca444c9648b3b7a8be04d0fb9812695" },
-  "FREE": { "version": "261206B", "md5": "c60ee0cd2d854af6b78870ac52b41633" },
-  "S4Y-FULL": { "version": "261206B", "md5": "9df6b51173f1872f2178794c4ef7815e" },
-  "S4Y-FREE": { "version": "261206B", "md5": "b3e0dc5f1a1547ae977896a13dfa3354" },
-  "S4Y-LIFETIME": { "version": "261206B", "md5": "d235aafe78a832797b020c1af3451907" }
+  "FULL": { "version": "261207A", "md5": "8d1191ee07cdef5baf2925f140ad4fad" },
+  "FREE": { "version": "261207A", "md5": "054c7793412b54cee0814ccdc47ac7bc" },
+  "S4Y-FULL": { "version": "261207A", "md5": "5fe2049d23e788a8e87077721c5378a7" },
+  "S4Y-FREE": { "version": "261207A", "md5": "046d8f45c8d74641d9de16a663d119c8" },
+  "S4Y-LIFETIME": { "version": "261207A", "md5": "1709776edf7da992bf5c41e37cb8c8a4" }
 }
