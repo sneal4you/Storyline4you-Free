@@ -60,7 +60,7 @@ Run one bot per PC.
 
 - **The Eternal Grove** (FULL, Factions): stronger defence of the north tree. The three juggernauts now stay next to the north tree, the party leaves a far fight when enemies reach the north Tree Singers, and after the two north turtles it guards the north tree before clearing the rest of the map. The pathfinder maps are loaded when the mission starts, so the bot no longer freezes in the middle of a fight. A Mesmer only steps back when an enemy is in melee range.
 - **Imperial Sanctum** (FULL): Shiro is always attacked, also during Meditation of the Reaper.
-- **Tihark Orchard** (Ranger): Troll Unguent instead of Savage Shot; the Ranger heals up before Jejumba and before the harpy invasion, no longer steps away from Jejumba when he follows, and no longer uses the Dervish skill bar while walking.
+- **Tihark Orchard** (Ranger, also without a summoning stone): Troll Unguent instead of Savage Shot, used whenever health drops below 75 %; the Ranger heals up before Jejumba and the harpy invasion, pulls each harpy group to the guards and only shoots once the harpies are fighting them, and keeps its bow range instead of fighting in melee.
 - **Skipped phases**: if Honing Your Skills was skipped by hand, Secondary Training claims its reward first, and The Honorable General farms the missing Sunspear points before First Spear.
 - **Kamadan**: the bot waits a moment after talking to an NPC before opening the storage (a game crash was reported there).
 - **All editions**: the bot restarts Guild Wars after 90 s without a stable map; items with no merchant value are kept instead of failing to sell; REPORT BUG screenshots never include other windows.
