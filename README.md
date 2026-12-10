@@ -56,7 +56,7 @@ All licenses are delivered on the [STORYLINE4YOU Discord server](https://discord
 
 Run one bot per PC.
 
-## Latest update (10 December 2026, version 261210B)
+## Latest update (10 December 2026, version 261210C)
 
 
 ### New classes
@@ -80,6 +80,7 @@ The bot now also plays with **Warrior, Necromancer, Elementalist and Paragon**, 
 - **Chahbek Village**: if Koss's final build cannot be loaded, the bot gives him the build of the phase instead of failing (reported with REPORT BUG). The phase also no longer fails after the fight because a skill was wrongly seen as still in use.
 - **Big News, Small Package**: the Cryptic Scroll Piece and the Bag of Kournan Coins are always picked up as mission items, even with white items turned off in the loot settings; before, the phase could fail in a loop (reported with REPORT BUG).
 - **The Honorable General**: if Runduk's rank quests were already claimed on this character (for example with another copy of the bot), the bot carries on with the mission instead of failing the phase in a loop (reported with REPORT BUG).
+- **Whirlwind Attack** (Dervish and Warrior): if the character does not have it (for example because The Honorable General was skipped), the bot learns it from Shiloh in the Sunspear Great Hall at the start of the next phase, so its slot in the build is no longer empty (reported with REPORT BUG).
 - **Consulate Docks**: a new way around the spot where characters got stuck against a wall. If the character still does not move for 4 minutes, the bot resigns and tries again instead of waiting until the mission time runs out.
 - **And A Hero Shall Lead Them**: an enemy on the route that loses no health for 60 seconds is ignored, so the bot moves on instead of standing there for minutes.
 - **The Council Is Called**: after two failed tries in a row to claim the reward, the bot restarts itself and Guild Wars.
@@ -116,14 +117,14 @@ The bot now also plays with **Warrior, Necromancer, Elementalist and Paragon**, 
 ### General
 
 - **Combat**: a skill that stays stuck "in use" no longer freezes the character for minutes: the bot cancels it, picks a new target or attacks the nearest enemy.
-- **Licenses**: each edition now only accepts its own license (FREE, FULL or LIFETIME).
+- **Licenses**: each edition now only accepts its own license (FREE, FULL or LIFETIME). The license windows are in English and show the edition of the bot.
 - **Accounts**: the bot finds your account by your character's name, so the account title in GW Launcher no longer matters. The account list shows only character names; an account without a character name is not listed and the bot tells you how to fix it. Before opening Guild Wars the bot checks that the account has an email, a password and a character name, and if Guild Wars stays on the login screen it tells you what to check.
 - **Casting**: the Necromancer waits for each spell to finish before moving or giving another order, so its spells are not cut short. If the Mesmer's target is immune to spells (for example under Shadow Form), it casts on the nearest other enemy in range, casters first, and then goes back to its target instead of standing idle.
 - **Recovery**: in Factions, a disconnection is now detected right away; before, a bot could stay disconnected for more than 15 minutes.
 - **Selling**: the character walks right up to the merchant before selling, so the sales go through.
 - **Armor**: the armor check now sees the armor you are wearing, so it is no longer reported missing (with the risk of buying it again). A Mesmer armor recipe that could not be tried for lack of materials or gold is tried again later, instead of leaving the character without armor.
 - **Log**: the log now only reports what the game confirms: actions that could not be checked are written as such, failures are written as warnings (before, some showed as successes), and times, maps and classes are the real ones. Your health in the last seconds is recorded for every class, so a death can be explained. The equipment you wear is written once per session, with a warning for upgrades that carry a penalty (Vampiric, Zealous). REPORT BUG reports can be solved faster.
-- **Interface**: the class buttons at the top of the window are now the **class icons** of the ten professions. Click yours and it gets a green border. The classes the bot does not play yet (Monk, Assassin and Ritualist) are dimmed, and in the FREE edition only the Dervish is active.
+- **Interface**: the class buttons at the top of the window are now the **class icons** of the ten professions. Click yours and it gets a green border. The classes the bot does not play yet (Monk, Assassin and Ritualist) are dimmed, and in the FREE edition only the Dervish is active. The version of the bot is shown in the title bar of its window.
 - **Char4you (FULL and LIFETIME)**: the character creator now runs inside the bot, in a small, cleaner window: the **NEW CHARACTER** button, left of REPORT BUG, opens it. Choose the account, the profession and sex, the name and the campaign, add the characters to the queue and press CREATE CHARACTERS; your new characters appear in the bot's character list as soon as you close it. There is no separate program any more. For now it creates Nightfall characters; Factions and Prophecies are shown greyed out. Not in the FREE edition.
 - **Multibot (LIFETIME)**: after The Great Escape, a bot that restarts itself keeps its own slot and account (it could take another bot's account).
 
